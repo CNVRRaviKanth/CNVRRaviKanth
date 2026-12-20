@@ -6,7 +6,9 @@
 
 <p>
   <a href="https://www.linkedin.com/in/ravikanth-chivukula-a9b2b729b/"><img src="https://img.shields.io/badge/LinkedIn-647F70?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="[[YOUR_PORTFOLIO_URL](https://cnvrravikanth.github.io)](https://cnvrravikanth.github.io/)"><img src="https://img.shields.io/badge/Portfolio-647F70?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://cnvrravikanth.github.io/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-647F70?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
   <a href="mailto:ravikanthapple489@gmail.com"><img src="https://img.shields.io/badge/Gmail-647F70?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
