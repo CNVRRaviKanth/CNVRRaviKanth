@@ -147,26 +147,29 @@ A web-based hotel management application developed using Flask, with a backend r
   <img src="https://skillicons.dev/icons?i=python,java,c,js" />
 </p>
 
-**AI / MACHINE LEARNING**
+**AI**
 
 <p>
   <img src="https://skillicons.dev/icons?i=pytorch,sklearn" />
-  <img src="https://img.shields.io/badge/ML-647F70?style=flat-square" />
-  <img src="https://img.shields.io/badge/DL-647F70?style=flat-square" />
-  <img src="https://img.shields.io/badge/LLMs-647F70?style=flat-square" />
+  <img src="https://img.shields.io/badge/Machine Learning-647F70?style=flat-square" />
+  <img src="https://img.shields.io/badge/Deep Learning-647F70?style=flat-square" />
+  <img src="https://img.shields.io/badge/LLMs-647F70?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-647F70?style=flat-square" />
   <img src="https://img.shields.io/badge/MCP-647F70?style=flat-square" />
-  <img src="https://img.shields.io/badge/Google_ADK-647F70?style=flat-square" />
+  <img src="https://img.shields.io/badge/Google_ADK-647F70?style=flat-square&logo=google&logoColor=white" />
 </p>
 
-**DATA SCIENCE & ANALYSIS**
+**Libraries**
+
 
 <p>
   <img src="https://img.shields.io/badge/NumPy-647F70?style=flat-square&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-647F70?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-647F70?style=flat-square" />
+  <img src="https://img.shields.io/badge/Matplotlib-647F70?style=flat-square&logo=matplotlib&logoColor=white" />
   <img src="https://img.shields.io/badge/Scikit--Learn-647F70?style=flat-square&logo=scikitlearn&logoColor=white" />
 </p>
+
+
 
 **BACKEND & FRONTEND**
 
@@ -177,9 +180,7 @@ A web-based hotel management application developed using Flask, with a backend r
 **DATABASES & CLOUD**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,aws" />
-  <img src="https://img.shields.io/badge/AWS-Basic%20Knowledge-647F70?style=flat-square&logo=amazonaws&logoColor=white" />
-</p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,aws,azure" /></p>
 
 **DEVELOPMENT TOOLS**
 
